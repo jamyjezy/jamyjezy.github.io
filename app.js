@@ -17,16 +17,6 @@
   $("#footerName").textContent = S.name;
   $("#year").textContent = new Date().getFullYear();
 
-  // Stats
-  const videos = CATS.flatMap((c) => c.items).filter((i) => i.type === "video").length;
-  const graphics = CATS.flatMap((c) => c.items).filter((i) => i.type === "image").length;
-  const stats = [
-    [videos, "videos edited"],
-    [CATS.length, "formats"],
-    [graphics, "graphics"],
-  ];
-  $("#stats").innerHTML = stats.map(([n, l]) => `<li><strong>${n}</strong><span>${l}</span></li>`).join("");
-
   // Contact
   const links = [];
   const mailIcon = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="2"/></svg>`;
