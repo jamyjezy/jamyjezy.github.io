@@ -16,7 +16,6 @@
   $("#aboutText").textContent = S.about;
   $("#footerName").textContent = S.name;
   $("#year").textContent = new Date().getFullYear();
-  $("#heroBg").style.backgroundImage = `url("${thumb(S.featuredId, 1920)}")`;
 
   // Stats
   const videos = CATS.flatMap((c) => c.items).filter((i) => i.type === "video").length;
