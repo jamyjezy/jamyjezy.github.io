@@ -5,8 +5,8 @@
   --line: #1b2640;
   --text: #f2f5fb;
   --muted: #8d98b3;
-  --accent: #2f5bff;
-  --accent-2: #8fb0ff;
+  --accent: #1f42c9;
+  --accent-2: #7d9ae8;
   --radius: 14px;
   --gutter: clamp(16px, 4vw, 48px);
 }
@@ -48,7 +48,7 @@ h1, h2 { font-family: "Syne", sans-serif; letter-spacing: -0.02em; line-height: 
 /* Soft colour glows */
 .glow { position: absolute; border-radius: 50%; filter: blur(90px); opacity: .55; will-change: transform; }
 .g1 { width: 55vw; height: 55vw; left: -12vw; top: -18vw; background: radial-gradient(circle, #1e3a8a, transparent 65%); animation: float1 18s ease-in-out infinite alternate; }
-.g2 { width: 45vw; height: 45vw; right: -10vw; top: 5vh; background: radial-gradient(circle, #2f5bff, transparent 65%); opacity: .3; animation: float2 22s ease-in-out infinite alternate; }
+.g2 { width: 45vw; height: 45vw; right: -10vw; top: 5vh; background: radial-gradient(circle, #1f42c9, transparent 65%); opacity: .3; animation: float2 22s ease-in-out infinite alternate; }
 .g3 { width: 40vw; height: 40vw; left: 30vw; bottom: -20vw; background: radial-gradient(circle, #0f2a6b, transparent 65%); opacity: .6; animation: float3 26s ease-in-out infinite alternate; }
 @keyframes float1 { to { transform: translate(14vw, 10vh) scale(1.15); } }
 @keyframes float2 { to { transform: translate(-12vw, 14vh) scale(.9); } }
@@ -64,7 +64,7 @@ h1, h2 { font-family: "Syne", sans-serif; letter-spacing: -0.02em; line-height: 
 }
 .ruler { height: 14px; background: repeating-linear-gradient(to right, rgba(255,255,255,.25) 0 1px, transparent 1px 10%), repeating-linear-gradient(to right, rgba(255,255,255,.12) 0 1px, transparent 1px 2.5%); background-size: 100% 100%, 100% 50%; background-repeat: no-repeat; background-position: 0 0, 0 100%; }
 .track { position: relative; height: 34px; border-radius: 6px; background: rgba(255,255,255,.03); }
-.track span { position: absolute; top: 3px; bottom: 3px; border-radius: 5px; background: linear-gradient(135deg, rgba(47,91,255,.6), rgba(47,91,255,.25)); border: 1px solid rgba(110,145,255,.5); }
+.track span { position: absolute; top: 3px; bottom: 3px; border-radius: 5px; background: linear-gradient(135deg, rgba(31,66,201,.6), rgba(31,66,201,.25)); border: 1px solid rgba(110,145,255,.5); }
 .track.t2 span { background: linear-gradient(135deg, rgba(143,176,255,.45), rgba(143,176,255,.15)); border-color: rgba(170,195,255,.45); }
 .track.t3 span { background: linear-gradient(135deg, rgba(30,58,138,.75), rgba(30,58,138,.35)); border-color: rgba(70,105,200,.5); }
 .track.audio { height: 40px; }
@@ -95,7 +95,7 @@ h1, h2 { font-family: "Syne", sans-serif; letter-spacing: -0.02em; line-height: 
 .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 999px; font-weight: 600; font-size: .95rem; transition: transform .2s, background .2s, border-color .2s; }
 .btn:hover { transform: translateY(-2px); }
 .btn.primary { background: var(--accent); color: #fff; }
-.btn.primary:hover { background: #4a72ff; }
+.btn.primary:hover { background: #2a52e0; }
 .btn.ghost { border: 1px solid rgba(255,255,255,.25); }
 .btn.ghost:hover { border-color: #fff; }
 .stats { list-style: none; display: flex; flex-wrap: wrap; gap: clamp(20px, 5vw, 56px); margin-top: 56px; }
@@ -149,7 +149,7 @@ h1, h2 { font-family: "Syne", sans-serif; letter-spacing: -0.02em; line-height: 
 /* About / contact */
 .about { padding: 72px var(--gutter); border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 40px; }
 .about p { font-size: clamp(1.1rem, 2vw, 1.4rem); color: #cfd6e6; max-width: 780px; }
-.contact { padding: 96px var(--gutter) 120px; text-align: center; background: radial-gradient(ellipse at 50% 0%, rgba(47,91,255,.18), transparent 60%); }
+.contact { padding: 96px var(--gutter) 120px; text-align: center; background: radial-gradient(ellipse at 50% 0%, rgba(31,66,201,.18), transparent 60%); }
 .contact h2 { font-size: clamp(2rem, 6vw, 4.4rem); max-width: 900px; margin: 0 auto 36px; }
 .contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 .footer { padding: 28px var(--gutter); border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
