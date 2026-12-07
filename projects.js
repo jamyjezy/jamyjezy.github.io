@@ -10,12 +10,13 @@
 // ─────────────────────────────────────────────────────────────
 
 window.SITE = {
-  name: "Aika De Matta",
+  name: "Jameel Jezrel Francisco",
   role: "Video Editor",
   tagline: "Short-form, UGC and long-form edits that hold attention from the first frame.",
   about:
     "I cut scroll-stopping videos for brands and creators: YouTube Shorts, UGC ads, AI-assisted UGC, ranking compilations and long-form content, plus the graphics that go with them. Fast turnarounds, clean pacing, captions that land.",
-  contactEmail: "", // e.g. "you@example.com" — leave empty to hide the email button
+  contactEmail: "francisco.jameel@gmail.com", // leave empty to hide
+  contactPhone: "+63 961 697 2966", // leave empty to hide
   contactLinks: [
     // { label: "Instagram", url: "https://instagram.com/yourhandle" },
   ],
