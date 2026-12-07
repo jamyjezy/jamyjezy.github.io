@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Video Editing Portfolio</title>
+  <meta name="description" content="Video editing portfolio: YouTube Shorts, UGC ads, AI UGC, ranking videos, long form and graphic design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top" id="brand"></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg" id="heroBg"></div>
+      <div class="hero-inner">
+        <p class="eyebrow" id="role"></p>
+        <h1 id="heroName"></h1>
+        <p class="tagline" id="tagline"></p>
+        <div class="hero-actions">
+          <button class="btn primary" id="playReel">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            Play featured edit
+          </button>
+          <a class="btn ghost" href="#work">Browse work</a>
+        </div>
+        <ul class="stats" id="stats"></ul>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="section-head">
+        <h2>Selected work</h2>
+        <div class="tabs" id="tabs" role="tablist"></div>
+      </div>
+      <div id="sections"></div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>About</h2>
+      <p id="aboutText"></p>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Let's make something that stops the scroll.</h2>
+      <div class="contact-links" id="contactLinks"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><span id="footerName"></span> · <span id="year"></span></footer>
+
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-body" id="modalBody">
+      <button class="modal-close" data-close aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <button class="modal-nav prev" id="prevBtn" aria-label="Previous">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <div class="stage" id="stage"></div>
+      <button class="modal-nav next" id="nextBtn" aria-label="Next">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+      <p class="modal-title" id="modalTitle"></p>
+    </div>
+  </div>
+
+  <script src="projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
